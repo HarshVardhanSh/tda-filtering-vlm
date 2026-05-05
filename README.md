@@ -38,6 +38,16 @@ Reused components:
 - Pretrained CLIP backbone
 - Original OOD benchmark setup
 
+
+This project builds on:
+
+@article{karmanov2024efficient,
+  title={Efficient Test-Time Adaptation of Vision-Language Models},
+  author={Karmanov, Adilbek and Guan, Dayan and Lu, Shijian and El Saddik, Abdulmotaleb and Xing, Eric},
+  year={2024}
+}
+
+
 ## Running Experiments
 
 Example:
